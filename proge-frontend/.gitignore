@@ -1,0 +1,12 @@
+# --- Frontend Ignores ---
+node_modules/
+build/
+dist/
+.env
+
+# --- Backend Ignores ---
+target/
+.mvn/
+*.class
+.idea/
+*.iml
